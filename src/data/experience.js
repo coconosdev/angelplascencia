@@ -92,16 +92,4 @@ export const experienceData = [
     skills: ['Angular', 'Ionic', 'TypeScript', 'Storybook', 'Jasmine', 'SASS', 'Git', 'Scrum'],
     logo: kohoLogo,
   },
-  {
-    id: '8',
-    title: 'Front-End Developer',
-    dates: '2024 – Present',
-    place: 'Transact Campus',
-    where: 'Remote',
-    page: 'https://www.transactcampus.com',
-    description:
-      'Building a campus payments platform in Angular, delivering accessible UI components, TypeScript improvements, and Storybook documentation for a B2B SaaS product used by universities across North America.',
-    skills: ['Angular', 'TypeScript', 'Storybook', 'Jasmine', 'HTML5', 'SASS', 'Git', 'Scrum'],
-    logo: transactLogo,
-  },
 ];
