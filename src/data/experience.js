@@ -5,7 +5,8 @@ import dreamboxLogo from '../images/logos/dreambox.png';
 import repvueLogo from '../images/logos/repvue.png';
 import deckersLogo from '../images/logos/deckers.png';
 import kohoLogo from '../images/logos/koho.png';
-import transactLogo from '../images/logos/transact.png';
+// Restore along with the Transact Campus entry (removed temporarily in e039770)
+// import transactLogo from '../images/logos/transact.png';
 
 export const experienceData = [
   {
