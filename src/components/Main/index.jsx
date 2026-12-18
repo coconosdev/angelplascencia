@@ -21,9 +21,6 @@ const Main = () => {
         <Link to="/contact">
           <Button>Contact me</Button>
         </Link>
-        <a href="/Resume Angel Plascencia.pdf" download className="hero__download">
-          Download Resume
-        </a>
       </div>
     </section>
   );

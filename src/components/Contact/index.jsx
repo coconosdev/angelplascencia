@@ -28,11 +28,7 @@ const Contact = () => {
       <Heading>Contact</Heading>
 
       <p className="contact__intro">
-        Have a role or project in mind? Send a message or{' '}
-        <a href="/Resume Angel Plascencia.pdf" download>
-          download my resume
-        </a>
-        .
+        Have a role or project in mind? Send a message!
       </p>
 
       <form ref={form} onSubmit={sendEmail} className="contact__form" noValidate>
